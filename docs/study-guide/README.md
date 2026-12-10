@@ -1,3 +1,5 @@
+> **在线阅读**：[单页完整版 Markdown（浏览器直接预览）](slatedb-study-guide-full.md) · [Kindle EPUB 下载（2:1 等宽字体）](slatedb-study-guide-zh-CN.epub)
+
 # SlateDB 源码与架构深度解析（v0.18.1）
 
 > 一套面向云原生对象存储的嵌入式 LSM-Tree 存储引擎深度指南：**原理博客 + 核心源码导读 + 术语表**。
